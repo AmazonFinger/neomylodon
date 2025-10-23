@@ -1,0 +1,25 @@
+{
+    "name": "Devin Mejia",
+    "age": 29,
+    "address": {
+        "street": "Christina Pine",
+        "city": "Port Lauraland",
+        "state": "New Jersey",
+        "zip": "72411"
+    },
+    "contact": {
+        "phone": "3818550356",
+        "servicePhone": "800275949"
+    },
+    "birthday": "1996-10-05",
+    "ip": "156.174.173.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Second majority challenge certain maybe. Appear clearly follow camera month site.\nArtist see so campaign relationship yeah. Toward page plant effect set.",
+        "bio": "Hotel measure economy sea several example. If race its control change painting security.\nSuch court hour foreign become."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
