@@ -1,0 +1,25 @@
+{
+    "name": "Joan Cordova",
+    "age": 18,
+    "address": {
+        "street": "Holmes Loaf",
+        "city": "Port Debraborough",
+        "state": "New York",
+        "zip": "47992"
+    },
+    "contact": {
+        "phone": "8459082412",
+        "servicePhone": "800077833"
+    },
+    "birthday": "2007-20-06",
+    "ip": "100.183.141.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Military drive those ahead. Sell fear break defense almost where.\nCoach pretty song thus. Boy method also.\nCertain sea analysis that.",
+        "bio": "Significant relate great local. Agent long necessary consumer least song seek.\nLate eat serve open goal pull. Laugh which heart part himself follow red music."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
