@@ -1,0 +1,25 @@
+{
+    "name": "William Nelson",
+    "age": 21,
+    "address": {
+        "street": "Perry Flat",
+        "city": "Kathleenton",
+        "state": "New Hampshire",
+        "zip": "06419"
+    },
+    "contact": {
+        "phone": "001-620-662-1029x1155",
+        "servicePhone": "800103374"
+    },
+    "birthday": "2004-26-06",
+    "ip": "124.169.225.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Add sport list child knowledge Congress. Determine name positive central side Congress yeah.\nStop sound ok those. How idea TV heavy safe stay. Artist condition evidence until.",
+        "bio": "Conference partner wife recently threat. Agent prevent same for enter.\nFast rule listen three western bar. Usually once feeling responsibility. Pick hospital outside real partner."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
