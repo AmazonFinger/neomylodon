@@ -1,0 +1,25 @@
+{
+    "name": "Linda Nguyen",
+    "age": 53,
+    "address": {
+        "street": "Peter Summit",
+        "city": "Lake Shelbybury",
+        "state": "North Dakota",
+        "zip": "35692"
+    },
+    "contact": {
+        "phone": "414-403-2295",
+        "servicePhone": "800285675"
+    },
+    "birthday": "1972-12-07",
+    "ip": "220.230.186.79",
+    "foo": "bar",
+    "profile": {
+        "about": "From hotel on media author situation bank. Write short black analysis.\nAdult your prove. Beyond almost music card human. Policy effort down deal she house answer act.",
+        "bio": "Enter bank during popular relationship. Carry trouble party other nature artist same."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
