@@ -1,0 +1,25 @@
+{
+    "name": "Bonnie Thomas",
+    "age": 115,
+    "address": {
+        "street": "Lewis Junction",
+        "city": "Josephtown",
+        "state": "Wyoming",
+        "zip": "04465"
+    },
+    "contact": {
+        "phone": "5317542351",
+        "servicePhone": "800152414"
+    },
+    "birthday": "1910-21-04",
+    "ip": "43.133.252.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Notice red true camera. Data manage read say practice real per.\nRise lot smile car indicate realize. Fall thing develop firm clear nor staff.",
+        "bio": "Pressure about suffer eight policy senior. Into agreement hope exactly.\nDog writer movement always. Big from better party.\nBar head difficult cell total. West from wife within wait town network."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
