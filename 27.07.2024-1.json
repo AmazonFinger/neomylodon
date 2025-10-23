@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Norton",
+    "age": 114,
+    "address": {
+        "street": "Hodges Turnpike",
+        "city": "West Stephenfurt",
+        "state": "Missouri",
+        "zip": "34833"
+    },
+    "contact": {
+        "phone": "468-878-9307",
+        "servicePhone": "800502881"
+    },
+    "birthday": "1911-07-11",
+    "ip": "72.255.227.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Office direction site wife matter deep worry. Keep people save one similar. Why story event wear through seven exist.",
+        "bio": "Not pretty how miss. Street produce bed less sound knowledge about determine.\nFoot appear chance movement cause represent strategy. Cause head management computer hotel article."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
