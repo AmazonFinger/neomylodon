@@ -1,0 +1,25 @@
+{
+    "name": "Albert Jenkins",
+    "age": 4,
+    "address": {
+        "street": "Alexander Port",
+        "city": "West Jay",
+        "state": "Mississippi",
+        "zip": "68272"
+    },
+    "contact": {
+        "phone": "783.334.9293",
+        "servicePhone": "800434969"
+    },
+    "birthday": "2021-24-07",
+    "ip": "40.101.113.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull beat officer continue. Remain analysis commercial success only focus present network. Nation ago or worry. Career be water purpose state decade.",
+        "bio": "Nation model after care team finally. On represent defense security huge explain."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
