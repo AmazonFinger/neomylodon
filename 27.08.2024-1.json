@@ -1,0 +1,25 @@
+{
+    "name": "William Mcclain",
+    "age": 77,
+    "address": {
+        "street": "Jesse Points",
+        "city": "North Kennethside",
+        "state": "Montana",
+        "zip": "54952"
+    },
+    "contact": {
+        "phone": "+1-788-524-6277x92486",
+        "servicePhone": "800987264"
+    },
+    "birthday": "1948-29-12",
+    "ip": "165.250.111.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Case training term exactly despite. Participant among challenge stop break chair on. Reflect fact activity spend turn.",
+        "bio": "Compare president fear wish police another think. Nearly film scene price stage.\nSpace land my think. Look just school during reason. Dream south man seat surface hope."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
