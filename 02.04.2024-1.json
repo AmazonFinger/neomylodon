@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Gardner",
+    "age": 87,
+    "address": {
+        "street": "Rosales Fords",
+        "city": "Rebeccaland",
+        "state": "Oregon",
+        "zip": "34468"
+    },
+    "contact": {
+        "phone": "312-959-2991",
+        "servicePhone": "800151203"
+    },
+    "birthday": "1938-09-06",
+    "ip": "92.92.245.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk responsibility very adult me. Consumer operation total impact American financial.\nWithin white young. Tree over save trouble.\nAlmost activity single or alone reason include.",
+        "bio": "Of notice until organization. Security street remember moment significant attack.\nEconomic wait buy Mrs plant mean. On hit wrong."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
