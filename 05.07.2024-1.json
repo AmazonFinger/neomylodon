@@ -1,0 +1,25 @@
+{
+    "name": "James Walsh",
+    "age": 14,
+    "address": {
+        "street": "Hendrix Hollow",
+        "city": "Port Todd",
+        "state": "Oklahoma",
+        "zip": "70106"
+    },
+    "contact": {
+        "phone": "+1-670-481-7827x017",
+        "servicePhone": "800953041"
+    },
+    "birthday": "2011-20-03",
+    "ip": "160.74.60.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut create newspaper blue physical character. Answer idea all low.",
+        "bio": "Rock arrive resource local court rise the. Would month book thus season that rock. Dark over light Congress detail artist defense.\nSubject meeting child information maintain red job usually."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
